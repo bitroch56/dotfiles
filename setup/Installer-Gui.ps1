@@ -5,9 +5,8 @@ try {
     Add-Type -AssemblyName System.Drawing
     [System.Windows.Forms.Application]::EnableVisualStyles()
 
-    $catalogPath = Join-Path $PSScriptRoot 'windows\apps-windows.json'
-    $catalog = Get-Content -LiteralPath $catalogPath -Raw -Encoding UTF8 | ConvertFrom-Json
-    if (-not $catalog.categories) { throw 'Le catalogue ne contient aucune application.' }
+    . (Join-Path $PSScriptRoot 'windows\Catalog.ps1')
+    $catalog = Get-AppCatalog
 
     $form = [System.Windows.Forms.Form]::new()
     $form.Text = 'Installation du PC · dotfiles'
@@ -119,7 +118,8 @@ try {
         $group = [System.Windows.Forms.ListViewGroup]::new([string]$category.name)
         $null = $list.Groups.Add($group)
         foreach ($app in $category.apps) {
-            Add-Row "app:$($app.id)" ([string]$app.name) $group $true
+            # Les applications réservées à un autre appareil (champ "when") sont décochées.
+            Add-Row "app:$($app.id)" ([string]$app.name) $group (Test-AppApplies $app)
         }
     }
     $wslGroup = [System.Windows.Forms.ListViewGroup]::new('WSL et outils défensifs · optionnel')

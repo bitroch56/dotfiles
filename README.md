@@ -2,6 +2,22 @@
 
 Installation reproductible de mes applications Windows, distributions WSL et outils de cybersécurité défensive.
 
+## Démarrage rapide sur un Windows neuf
+
+Ouvre **PowerShell** et colle :
+
+```powershell
+irm https://raw.githubusercontent.com/bitroch56/dotfiles/main/bootstrap.ps1 | iex
+```
+
+Le script [bootstrap.ps1](bootstrap.ps1) active WinGet si besoin, télécharge ce dépôt dans `%USERPROFILE%\dotfiles` (sans avoir besoin de Git), puis ouvre l'installateur graphique. Pour tout installer d'un coup, sans interface :
+
+```powershell
+$env:DOTFILES_UNATTENDED = '1'; irm https://raw.githubusercontent.com/bitroch56/dotfiles/main/bootstrap.ps1 | iex
+```
+
+Le catalogue reprend toutes les applications de la Surface, à l'exception des jeux Steam (réinstallés depuis la bibliothèque Steam) et des applications fournies avec Windows. Les logiciels sans paquet WinGet (licences, comptes, formulaires) sont listés dans la section [installation manuelle](setup/windows/catalogue-applications.md#installation-manuelle-et-options) et rappelés à la fin de l'installation. Les applications réservées à un type d'appareil (application Surface, runtimes ARM64) sont ignorées automatiquement sur les autres PC. Relancer l'installation est sans risque : les applications déjà installées sont comptées comme réussies.
+
 ## Installation avec interface graphique
 
 Sur Windows, double-clique sur **[Installer.cmd](Installer.cmd)** à la racine du dépôt. Coche les applications souhaitées, puis clique sur **Installer la sélection**. La fenêtre affiche l'état de chaque application ou étape (`En attente`, `En cours`, `Fait`, `Échoué`) et un journal détaillé. Les installations manuelles sont accessibles par le lien en haut de la fenêtre.
@@ -14,12 +30,14 @@ L'interface utilise Windows PowerShell et WinForms, sans dépendance supplément
 
 ```text
 .
+|-- bootstrap.ps1
 |-- Installer.cmd
 |-- setup/
 |   |-- Installer-Gui.ps1
 |   |-- Run-Installer.ps1
 |   |-- windows/
 |   |   |-- apps-windows.json
+|   |   |-- Catalog.ps1
 |   |   |-- Export-AppCatalogue.ps1
 |   |   |-- Install-Apps.ps1
 |   |   `-- catalogue-applications.md
@@ -48,6 +66,10 @@ Le [catalogue WinGet](setup/windows/apps-windows.json) organise les applications
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\setup\windows\Install-Apps.ps1
 ```
+
+Options : `-Category 'Audio et multimédia'` pour une seule catégorie, `-Exclude Valve.Steam` pour ignorer un paquet, `-IncludeAllDevices` pour installer aussi les entrées réservées à un autre appareil.
+
+Dans `apps-windows.json`, chaque application peut préciser `source` (`msstore` pour le Microsoft Store), `when` (`arm64`, `x64` ou `surface`) et `override` (arguments de l'installeur, par exemple les charges de travail de Visual Studio Build Tools).
 
 Le script installe les applications WinGet du catalogue, dont Sunshine et Moonlight sur chaque PC où il est exécuté. Sunshine sert d'hôte de streaming et Moonlight de client. Wireshark peut demander l'installation de Npcap et des droits administrateur.
 
@@ -86,6 +108,6 @@ Utilise les outils d'analyse uniquement sur des systèmes et des données que tu
 
 ## IA locale et agents
 
-La catégorie **IA locale** ajoute LM Studio au catalogue WinGet ; le script d'installation Windows l'installe avec les autres applications. Le guide [IA locale](ia/README.md) explique comment commencer avec AnythingLLM Desktop pour créer des agents dédiés à des tâches et comment choisir le bon installeur pour la Surface Snapdragon ou le PC x64.
+La catégorie **IA et assistants** ajoute Claude, Gemini, Ollama, LM Studio et AI Dev Gallery au catalogue ; le script d'installation Windows l'installe avec les autres applications. Le guide [IA locale](ia/README.md) explique comment commencer avec AnythingLLM Desktop pour créer des agents dédiés à des tâches et comment choisir le bon installeur pour la Surface Snapdragon ou le PC x64.
 
 AMD Software: Adrenalin Edition est une option manuelle réservée au PC avec Radeon RX 7900 XTX. Les applications manuelles et les logiciels optionnels sont listés dans le [catalogue Windows](setup/windows/catalogue-applications.md).

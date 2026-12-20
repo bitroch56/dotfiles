@@ -30,11 +30,11 @@ function Invoke-CommandStep {
 
 try {
     $selection = Get-Content -LiteralPath $SelectionPath -Raw -Encoding UTF8 | ConvertFrom-Json
-    $catalogPath = Join-Path $PSScriptRoot 'windows\apps-windows.json'
-    $catalog = Get-Content -LiteralPath $catalogPath -Raw -Encoding UTF8 | ConvertFrom-Json
+    . (Join-Path $PSScriptRoot 'windows\Catalog.ps1')
+    $catalog = Get-AppCatalog
     $knownApps = @{}
     foreach ($category in $catalog.categories) {
-        foreach ($app in $category.apps) { $knownApps[[string]$app.id] = [string]$app.name }
+        foreach ($app in $category.apps) { $knownApps[[string]$app.id] = $app }
     }
 
     $items = @($selection.items)
@@ -63,11 +63,8 @@ try {
                 Send-Event -Type 'status' -Id $id -State 'failed' -Message 'WinGet introuvable : installer App Installer'
                 continue
             }
-            $code = Invoke-CommandStep -File 'winget.exe' -Id $id -Arguments @(
-                'install', '--id', $packageId, '--exact', '--source', 'winget',
-                '--accept-package-agreements', '--accept-source-agreements',
-                '--disable-interactivity', '--silent'
-            )
+            $code = Invoke-CommandStep -File 'winget.exe' -Id $id -Arguments (Get-WingetInstallArguments $knownApps[$packageId])
+            if (Test-WingetSuccess $code) { $code = 0 }
         }
         elseif ($id -eq 'wsl' -or $id -eq 'tools') {
             $scriptName = if ($id -eq 'wsl') { 'Install-WSL-Distros.ps1' } else { 'Install-DefensiveTools.ps1' }

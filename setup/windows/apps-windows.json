@@ -4,10 +4,26 @@
       "name": "Web et communication",
       "apps": [
         { "name": "Firefox", "id": "Mozilla.Firefox", "logo": "https://cdn.simpleicons.org/firefox" },
+        { "name": "Google Chrome", "id": "Google.Chrome", "logo": "https://cdn.simpleicons.org/googlechrome" },
         { "name": "Spotify", "id": "Spotify.Spotify", "logo": "https://cdn.simpleicons.org/spotify" },
         { "name": "Deezer", "id": "Deezer.Deezer", "logo": "https://cdn.simpleicons.org/deezer" },
         { "name": "Discord", "id": "Discord.Discord", "logo": "https://cdn.simpleicons.org/discord" },
-        { "name": "NordVPN", "id": "NordSecurity.NordVPN", "logo": "https://cdn.simpleicons.org/nordvpn" }
+        { "name": "Telegram Desktop", "id": "Telegram.TelegramDesktop", "logo": "https://cdn.simpleicons.org/telegram" }
+      ]
+    },
+    {
+      "name": "Bureautique et cloud",
+      "apps": [
+        { "name": "LibreOffice", "id": "TheDocumentFoundation.LibreOffice", "logo": "https://cdn.simpleicons.org/libreoffice" },
+        { "name": "Microsoft 365 Copilot", "id": "Microsoft.365Copilot", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/microsoft.svg" },
+        { "name": "Outlook (nouveau)", "id": "Microsoft.Outlook", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/envelope-fill.svg" },
+        { "name": "Google Drive", "id": "Google.GoogleDrive", "logo": "https://cdn.simpleicons.org/googledrive" },
+        { "name": "ArtCraft Launcher", "id": "ArtCraft.CraftLauncher", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/grid-3x3-gap-fill.svg" },
+        { "name": "WordCraft", "id": "ArtCraft.WordCraft", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/file-earmark-word-fill.svg" },
+        { "name": "GridCraft", "id": "ArtCraft.GridCraft", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/file-earmark-spreadsheet-fill.svg" },
+        { "name": "PdfCraft", "id": "ArtCraft.PdfCraft", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/file-earmark-pdf-fill.svg" },
+        { "name": "PhotoCraft", "id": "ArtCraft.PhotoCraft", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/image-fill.svg" },
+        { "name": "VectorCraft", "id": "ArtCraft.VectorCraft", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/vector-pen.svg" }
       ]
     },
     {
@@ -29,9 +45,18 @@
         { "name": "Windows Terminal", "id": "Microsoft.WindowsTerminal", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/terminal-fill.svg" },
         { "name": "PowerToys", "id": "Microsoft.PowerToys", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/gear-wide-connected.svg" },
         { "name": "Windows Subsystem for Linux", "id": "Microsoft.WSL", "logo": "https://cdn.simpleicons.org/linux" },
+        { "name": "usbipd-win (USB vers WSL)", "id": "dorssel.usbipd-win", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/usb-symbol.svg" },
         { "name": "Docker Desktop", "id": "Docker.DockerDesktop", "logo": "https://cdn.simpleicons.org/docker" },
-        { "name": "Python 3.13", "id": "Python.Python.3.13", "logo": "https://cdn.simpleicons.org/python" },
+        { "name": "Python Install Manager", "id": "Python.PythonInstallManager", "logo": "https://cdn.simpleicons.org/python" },
+        { "name": "Python 3.14", "id": "Python.Python.3.14", "logo": "https://cdn.simpleicons.org/python" },
+        { "name": "Python Launcher", "id": "Python.Launcher", "logo": "https://cdn.simpleicons.org/python" },
         { "name": "Node.js LTS", "id": "OpenJS.NodeJS.LTS", "logo": "https://cdn.simpleicons.org/nodedotjs" },
+        { "name": "Rustup (Rust)", "id": "Rustlang.Rustup", "logo": "https://cdn.simpleicons.org/rust" },
+        { "name": "CMake", "id": "Kitware.CMake", "logo": "https://cdn.simpleicons.org/cmake" },
+        { "name": "Visual Studio Build Tools 2022 (C++ et MSBuild)", "id": "Microsoft.VisualStudio.2022.BuildTools", "override": "--quiet --wait --norestart --add Microsoft.VisualStudio.Workload.VCTools --add Microsoft.VisualStudio.Workload.MSBuildTools --includeRecommended", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/hammer.svg" },
+        { "name": "Windows SDK 10.0.26100", "id": "Microsoft.WindowsSDK.10.0.26100", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/windows.svg" },
+        { "name": "age (chiffrement)", "id": "FiloSottile.age", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/key-fill.svg" },
+        { "name": "SOPS (secrets)", "id": "SecretsOPerationS.SOPS", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/shield-lock-fill.svg" },
         { "name": "WinSCP", "id": "WinSCP.WinSCP", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/arrow-left-right.svg" },
         { "name": "Oracle VirtualBox", "id": "Oracle.VirtualBox", "logo": "https://cdn.simpleicons.org/virtualbox" }
       ]
@@ -41,21 +66,34 @@
       "apps": [
         { "name": "Spicetify", "id": "Spicetify.Spicetify", "logo": "https://cdn.simpleicons.org/spotify" },
         { "name": "VirtualDJ", "id": "AtomixProductions.VirtualDJ", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/music-note-beamed.svg" },
+        { "name": "rekordbox", "id": "AlphaTheta.rekordbox", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/vinyl-fill.svg" },
         { "name": "Audacity", "id": "Audacity.Audacity", "logo": "https://cdn.simpleicons.org/audacity" },
         { "name": "VLC", "id": "VideoLAN.VLC", "logo": "https://cdn.simpleicons.org/vlcmediaplayer" }
+      ]
+    },
+    {
+      "name": "Réseau et VPN",
+      "apps": [
+        { "name": "NordVPN", "id": "NordSecurity.NordVPN", "logo": "https://cdn.simpleicons.org/nordvpn" },
+        { "name": "WireGuard", "id": "WireGuard.WireGuard", "logo": "https://cdn.simpleicons.org/wireguard" }
       ]
     },
     {
       "name": "Cybersécurité défensive",
       "apps": [
         { "name": "Wireshark", "id": "WiresharkFoundation.Wireshark", "logo": "https://cdn.simpleicons.org/wireshark" },
+        { "name": "Autopsy (forensique)", "id": "SleuthKit.Autopsy", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/search.svg" },
         { "name": "Microsoft Sysinternals Suite", "id": "Microsoft.Sysinternals.Suite", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/wrench-adjustable-circle.svg" }
       ]
     },
     {
-      "name": "IA locale",
+      "name": "IA et assistants",
       "apps": [
-        { "name": "LM Studio", "id": "ElementLabs.LMStudio", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/cpu-fill.svg" }
+        { "name": "Claude", "id": "Anthropic.Claude", "logo": "https://cdn.simpleicons.org/claude" },
+        { "name": "Gemini", "id": "Google.GeminiDesktop", "logo": "https://cdn.simpleicons.org/googlegemini" },
+        { "name": "Ollama", "id": "Ollama.Ollama", "logo": "https://cdn.simpleicons.org/ollama" },
+        { "name": "LM Studio", "id": "ElementLabs.LMStudio", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/cpu-fill.svg" },
+        { "name": "AI Dev Gallery (Microsoft Store)", "id": "9N9PN1MM3BD5", "source": "msstore", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/stars.svg" }
       ]
     },
     {
@@ -63,7 +101,27 @@
       "apps": [
         { "name": "7-Zip", "id": "7zip.7zip", "logo": "https://cdn.simpleicons.org/7zip" },
         { "name": "HWiNFO", "id": "REALiX.HWiNFO", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/cpu-fill.svg" },
-        { "name": "SignalRGB", "id": "WhirlwindFX.SignalRgb", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/lightbulb-fill.svg" }
+        { "name": "SignalRGB", "id": "WhirlwindFX.SignalRgb", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/lightbulb-fill.svg" },
+        { "name": "Logitech G HUB", "id": "Logitech.GHUB", "logo": "https://cdn.simpleicons.org/logitechg" },
+        { "name": "Logi Options+", "id": "Logitech.OptionsPlus", "logo": "https://cdn.simpleicons.org/logitech" },
+        { "name": "Apple Mobile Device Support", "id": "Apple.AppleMobileDeviceSupport", "logo": "https://cdn.simpleicons.org/apple" },
+        { "name": "Bonjour", "id": "Apple.Bonjour", "logo": "https://cdn.simpleicons.org/apple" },
+        { "name": "CodeMeter Runtime (licences logicielles)", "id": "Wibu-Systems.CodeMeterRuntimeKit", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/usb-drive-fill.svg" },
+        { "name": "Surface (Surface uniquement)", "id": "Microsoft.SurfaceApp", "when": "surface", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/laptop.svg" }
+      ]
+    },
+    {
+      "name": "Runtimes et dépendances",
+      "apps": [
+        { "name": "Visual C++ 2015+ Redistributable (x64)", "id": "Microsoft.VCRedist.2015+.x64", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/box-seam.svg" },
+        { "name": "Visual C++ 2015+ Redistributable (x86)", "id": "Microsoft.VCRedist.2015+.x86", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/box-seam.svg" },
+        { "name": "Visual C++ 2015+ Redistributable (ARM64)", "id": "Microsoft.VCRedist.2015+.arm64", "when": "arm64", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/box-seam.svg" },
+        { "name": "Visual C++ 2013 Redistributable (x64)", "id": "Microsoft.VCRedist.2013.x64", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/box-seam.svg" },
+        { "name": ".NET Desktop Runtime 8", "id": "Microsoft.DotNet.DesktopRuntime.8", "logo": "https://cdn.simpleicons.org/dotnet" },
+        { "name": ".NET Desktop Runtime 10", "id": "Microsoft.DotNet.DesktopRuntime.10", "logo": "https://cdn.simpleicons.org/dotnet" },
+        { "name": "DirectX End-User Runtime", "id": "Microsoft.DirectX", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/controller.svg" },
+        { "name": "Microsoft GameInput", "id": "Microsoft.GameInput", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/joystick.svg" },
+        { "name": "OpenCL, OpenGL et Vulkan Compatibility Pack (ARM)", "id": "Microsoft.OpenCLGLVulkanCompatibilityPack", "when": "arm64", "logo": "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/gpu-card.svg" }
       ]
     }
   ],
@@ -75,16 +133,70 @@
       "reason": "WinGet ne propose pas de paquet Riot Client générique ; ses entrées disponibles ciblent des jeux et des régions spécifiques."
     },
     {
+      "category": "Jeux",
+      "name": "Jeux Steam",
+      "url": "https://store.steampowered.com/",
+      "reason": "Volontairement exclus du catalogue : se réinstallent depuis la bibliothèque Steam (Hollow Knight: Silksong, The Binding of Isaac: Rebirth, Resident Evil, NEEDY GIRL OVERDOSE, ReStory, PUKEY GODDESS SHOT TRICK)."
+    },
+    {
       "category": "Broderie",
-      "name": "Hatch Embroidery (Wilcom)",
+      "name": "Hatch Embroidery 3 (Wilcom)",
       "url": "https://wilcom.com/",
-      "reason": "Installation depuis le compte Wilcom ; licence ou compte requis."
+      "reason": "Installation depuis le compte Wilcom ; licence ou compte requis. Installe aussi Wilcom Shell Extension."
     },
     {
       "category": "Audio",
-      "name": "Ableton Live",
-      "url": "https://www.ableton.com/live/",
-      "reason": "Installer depuis Ableton l'édition correspondant à la licence souhaitée."
+      "name": "Ableton Live 12 Intro",
+      "url": "https://www.ableton.com/account/",
+      "reason": "Installer depuis le compte Ableton l'édition correspondant à la licence (Intro sur la Surface). Le pilote Ableton USB Audio est fourni par Ableton."
+    },
+    {
+      "category": "Audio",
+      "name": "Xfer Records Serum 2",
+      "url": "https://xferrecords.com/",
+      "reason": "Synthétiseur sous licence ; télécharger depuis le compte Xfer Records."
+    },
+    {
+      "category": "Audio",
+      "name": "Vital",
+      "url": "https://vital.audio/",
+      "reason": "Synthétiseur gratuit ; téléchargement après connexion au compte Vital, pas de paquet WinGet."
+    },
+    {
+      "category": "Réseau et VPN",
+      "name": "FortiClient VPN",
+      "url": "https://www.fortinet.com/support/product-downloads#vpn",
+      "reason": "Pas de paquet WinGet officiel ; télécharger FortiClient VPN (version gratuite) depuis Fortinet."
+    },
+    {
+      "category": "Réseau et VPN",
+      "name": "OpenConnect-GUI",
+      "url": "https://gui.openconnect-vpn.net/download/",
+      "reason": "Pas de paquet WinGet ; installeur disponible sur le site du projet."
+    },
+    {
+      "category": "Réseau et VPN",
+      "name": "WakeOnLAN (Aquila Technology)",
+      "url": "https://www.aquilatech.com/",
+      "reason": "Pas de paquet WinGet ; installeur disponible sur le site de l'éditeur."
+    },
+    {
+      "category": "Cybersécurité défensive",
+      "name": "IDA Free 9.5 (Hex-Rays)",
+      "url": "https://hex-rays.com/ida-free",
+      "reason": "Le paquet WinGet Hex-Rays.IDA.Free est bloqué en 8.4 ; télécharger la version actuelle depuis Hex-Rays (compte requis)."
+    },
+    {
+      "category": "Cybersécurité défensive",
+      "name": "Exterro FTK Imager",
+      "url": "https://www.exterro.com/digital-forensics-software/ftk-imager",
+      "reason": "Téléchargement gratuit après formulaire Exterro ; pas de paquet WinGet."
+    },
+    {
+      "category": "Cybersécurité défensive",
+      "name": "Npcap",
+      "url": "https://npcap.com/#download",
+      "reason": "Pilote de capture requis par Wireshark ; l'installation silencieuse n'est pas permise par la licence gratuite. Lancer l'installeur Npcap après Wireshark."
     },
     {
       "category": "Cybersécurité défensive",
@@ -93,16 +205,22 @@
       "reason": "Fonctionnalité Windows à activer manuellement ; nécessite une édition compatible, la virtualisation et peut demander un redémarrage."
     },
     {
-      "category": "IA locale",
+      "category": "IA et assistants",
       "name": "AnythingLLM Desktop",
       "url": "https://docs.anythingllm.com/installation-desktop/windows",
       "reason": "Interface pour créer des agents et espaces de travail avec un moteur local intégré. Installer pour l'utilisateur courant et choisir l'installeur ARM64 pour la Surface Snapdragon ou x64 pour le PC Radeon."
     },
     {
-      "category": "IA locale",
+      "category": "IA et assistants",
       "name": "AMD Software: Adrenalin Edition",
       "url": "https://www.amd.com/en/support/download/drivers.html",
       "reason": "Optionnel : pilotes et logiciel AMD pour le PC avec Radeon RX 7900 XTX uniquement ; choisir le modèle exact sur le site AMD. Ne pas installer sur la Surface Snapdragon."
+    },
+    {
+      "category": "Windows",
+      "name": "Applications intégrées à Windows",
+      "url": "https://apps.microsoft.com/",
+      "reason": "Edge, OneDrive, Photos, Paint, Bloc-notes, Calculatrice, Outil Capture, Lien avec le téléphone, Xbox et les extensions vidéo/image sont fournies avec Windows 11 et se mettent à jour par le Microsoft Store."
     }
   ]
 }

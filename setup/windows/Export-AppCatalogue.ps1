@@ -34,7 +34,8 @@ foreach ($category in $catalog.categories) {
             throw "Application entry must have name, id, and logo fields: $($app | ConvertTo-Json -Compress)"
         }
 
-        $metadata = & winget show --id $app.id --exact --source winget --output-locale en-US --accept-source-agreements --disable-interactivity 2>&1
+        $source = if ($app.source) { [string]$app.source } else { 'winget' }
+        $metadata = & winget show --id $app.id --exact --source $source --output-locale en-US --accept-source-agreements --disable-interactivity 2>&1
         $exitCode = $LASTEXITCODE
         if ($exitCode -ne 0) {
             throw "WinGet could not retrieve metadata for $($app.name) ($($app.id)); exit code: $exitCode. Output: $($metadata -join ' ')"
